@@ -1,0 +1,172 @@
+/* =========================
+   GLOBAL STYLES
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    min-height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 20px;
+
+    background: linear-gradient(135deg, #0f172a, #2563eb);
+}
+
+
+/* =========================
+   CALCULATOR
+========================= */
+
+.calculator {
+    width: 100%;
+    max-width: 380px;
+
+    padding: 25px;
+
+    border-radius: 25px;
+
+    background: #1e293b;
+
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.35);
+}
+
+
+/* =========================
+   DISPLAY
+========================= */
+
+.display {
+    width: 100%;
+    height: 80px;
+
+    margin-bottom: 20px;
+
+    padding: 15px;
+
+    border: none;
+    border-radius: 15px;
+
+    background: #0f172a;
+    color: white;
+
+    font-size: 32px;
+    font-weight: bold;
+
+    text-align: right;
+
+    outline: none;
+}
+
+
+/* =========================
+   BUTTON GRID
+========================= */
+
+.buttons {
+    display: grid;
+
+    grid-template-columns: repeat(4, 1fr);
+
+    gap: 12px;
+}
+
+
+/* =========================
+   BUTTONS
+========================= */
+
+.btn {
+    height: 60px;
+
+    border: none;
+    border-radius: 15px;
+
+    background: #334155;
+    color: white;
+
+    font-size: 20px;
+    font-weight: bold;
+
+    cursor: pointer;
+
+    transition: all 0.2s ease;
+}
+
+.btn:hover {
+    background: #475569;
+
+    transform: translateY(-3px);
+}
+
+.btn:active {
+    transform: scale(0.95);
+}
+
+
+/* =========================
+   OPERATORS
+========================= */
+
+.operator {
+    background: #2563eb;
+}
+
+.operator:hover {
+    background: #1d4ed8;
+}
+
+
+/* =========================
+   EQUAL BUTTON
+========================= */
+
+.equal {
+    background: #ffd43b;
+    color: #222;
+}
+
+.equal:hover {
+    background: #facc15;
+}
+
+
+/* =========================
+   ZERO BUTTON
+========================= */
+
+.zero {
+    grid-column: span 2;
+}
+
+
+/* =========================
+   MOBILE RESPONSIVE
+========================= */
+
+@media (max-width: 480px) {
+
+    .calculator {
+        padding: 20px;
+    }
+
+    .display {
+        height: 70px;
+
+        font-size: 28px;
+    }
+
+    .btn {
+        height: 55px;
+
+        font-size: 18px;
+    }
+}
